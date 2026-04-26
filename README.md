@@ -2,7 +2,7 @@
 
 > 构建 AI 工程师核心能力 - 系统化的学习路线与资源集合
 
-[在线访问](https://ai-learning-roadmap.vercel.app/) | [预览截图](#截图)
+![整体图片](./screenshots/home.png)
 
 ---
 
